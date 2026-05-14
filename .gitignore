@@ -1,0 +1,9 @@
+# Ignore the virtual environment by name
+DisasResponse/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore environment variables
+.env
